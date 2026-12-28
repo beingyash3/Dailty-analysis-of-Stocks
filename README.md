@@ -1,0 +1,1 @@
+# Dailty-analysis-of-Stocks
